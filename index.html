@@ -8,8 +8,12 @@
 <meta name="description" content="Njörður er íslenskt Android-app í þróun fyrir sjósund, sjávarföll, veður og persónuleg öryggisviðmið.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="canonical" href="https://ennoris.github.io/njordur-web/">
+<link rel="alternate" hreflang="is" href="https://ennoris.github.io/njordur-web/">
+<link rel="alternate" hreflang="en" href="https://ennoris.github.io/njordur-web/en/">
+<link rel="alternate" hreflang="x-default" href="https://ennoris.github.io/njordur-web/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="is_IS">
+<meta property="og:locale:alternate" content="en_GB">
 <meta property="og:site_name" content="Njörður">
 <meta property="og:title" content="Njörður | Íslenskt sjósundsapp">
 <meta property="og:description" content="Þitt sund. Þín viðmið. Þín ákvörðun. Sjávarföll, veður og sjólag á einum stað. Appið er í einkaprófun.">
@@ -24,35 +28,10 @@
 <meta name="twitter:description" content="Þitt sund. Þín viðmið. Þín ákvörðun. Í einkaprófun.">
 <meta name="twitter:image" content="https://ennoris.github.io/njordur-web/assets/njordur-share-v1.png">
 <title>Njörður | Íslenskt sjósundsapp</title>
-<style>
-:root{color-scheme:dark;--bg:#081d2b;--panel:#173546;--aqua:#80d9db;--ink:#e7f2f4;--muted:#b8cbd5;--line:#345461;--amber:#ffd184}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}a{color:var(--aqua);overflow-wrap:anywhere}a:focus-visible{outline:3px solid var(--amber);outline-offset:4px}a:hover{text-decoration-thickness:2px}main,nav,footer{max-width:68rem;margin:auto;padding:1.25rem}nav{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}nav a{min-height:44px;display:inline-flex;align-items:center}nav .brand{font-weight:700;letter-spacing:.2em;text-decoration:none}nav div{display:flex;flex-wrap:wrap;gap:1rem}.hero{padding:3rem 0;text-align:center}.logo{display:block;width:min(16rem,70%);height:auto;margin:0 auto 1.5rem}h1,h2,h3{color:var(--aqua);line-height:1.2}h1{font-size:clamp(2.5rem,9vw,5rem);letter-spacing:.13em;margin:.5rem 0}h2{font-size:clamp(1.5rem,4vw,2rem);margin-top:2.5rem}h3{font-size:1.15rem;margin:.25rem 0}p{margin:.7rem 0}.lead{font-size:clamp(1.05rem,3vw,1.35rem);color:var(--muted);max-width:40rem;margin:1rem auto}.tag{font-size:.95rem;color:var(--amber);letter-spacing:.03em}.slogan{font-weight:600;font-size:1.25rem}.actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:1.5rem}.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.65rem 1.15rem;border:1px solid var(--aqua);border-radius:2rem;text-decoration:none;font-weight:600}.primary{background:var(--aqua);color:var(--bg)}.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.9rem}.feature{background:var(--panel);padding:1.3rem;border-radius:1rem}.feature p{color:var(--muted)}.symbol{font-size:1.7rem;color:var(--aqua)}.notice{border-left:3px solid var(--amber);padding:1rem 1.2rem;margin:2rem 0;color:var(--ink);background:#102d3d}.notice strong{color:var(--amber)}footer{border-top:1px solid var(--line);color:var(--muted);margin-top:2rem}footer a{display:inline-block;min-height:44px}.wave{width:100%;height:48px;color:var(--line)}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-/* Web 1.1: compact mobile navigation and responsive feature grid */
-nav{padding-block:.65rem;gap:.4rem 1rem}nav div{gap:.25rem .9rem}nav a{padding-inline:.15rem}nav div a{text-underline-offset:.23em}nav .brand{min-height:44px}
-.hero{padding:1.8rem 0 1.6rem}.logo{margin-bottom:.85rem}.hero .tag{margin:.45rem 0}.hero .slogan{margin:.6rem 0}.hero .lead{margin:.65rem auto}.actions{margin-top:1.1rem}
-.features{align-items:stretch}.feature{min-width:0}.feature h3{overflow-wrap:anywhere}.feature p{margin-bottom:0}.symbol{line-height:1.1}
-footer .credit{font-size:.93rem}footer .version{font-size:.85rem}
-@media(max-width:640px){
- nav{display:block;padding:.35rem .9rem .45rem}nav .brand{min-height:36px}
- nav div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 .25rem}
- nav div a{font-size:.83rem;justify-content:center;min-height:44px;text-align:center;overflow-wrap:normal;white-space:normal;padding-inline:0}
- main,footer{padding:1rem}
- .hero{padding:.85rem 0 1.1rem}.logo{width:min(12.5rem,55%);margin-bottom:.65rem}
- .tag{font-size:.77rem}.slogan{font-size:1.12rem}.lead{font-size:1rem}
- .actions{gap:.5rem}.button{padding:.55rem .8rem;font-size:.93rem}
- h2{margin-top:1.8rem}.wave{height:30px}
- #virkni .features{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
- #virkni .feature{padding:.85rem}.feature h3{font-size:1rem}.feature p{font-size:.94rem}
- #heimildir .features{grid-template-columns:1fr;gap:.65rem}
- .notice{margin:1.4rem 0;padding:.8rem 1rem}
-}
-@media(max-width:370px){nav div{grid-template-columns:repeat(2,minmax(0,1fr))}nav div a{justify-content:flex-start}}
-@media(max-width:340px){#virkni .features{grid-template-columns:1fr}}
-</style>
+<link rel="stylesheet" href="assets/home.css">
 </head>
 <body>
-<nav aria-label="Aðalvalmynd"><a class="brand" href="./" aria-current="page">NJÖRÐUR</a><div><a href="#virkni">Virkni</a><a href="#heimildir">Gagnaveitur</a><a href="privacy/">Persónuvernd</a><a href="#samskipti">Samskipti</a></div></nav>
+<nav aria-label="Aðalvalmynd"><div class="nav-top"><a class="brand" href="./" aria-current="page">NJÖRÐUR</a><span class="language-switch" role="group" aria-label="Tungumál"><a class="active" aria-current="true" href="./" lang="is" hreflang="is" aria-label="Íslenska">IS</a><a href="en/" lang="en" hreflang="en" aria-label="English">EN</a></span></div><div class="nav-links"><a href="#virkni">Virkni</a><a href="#heimildir">Gagnaveitur</a><a href="privacy/">Persónuvernd</a><a href="#samskipti">Samskipti</a></div></nav>
 <main>
 <section class="hero" aria-labelledby="title">
 <svg class="logo" viewBox="0 0 240 124" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Merki Njarðar, áttaviti og tvær öldur">
@@ -87,5 +66,5 @@ footer .credit{font-size:.93rem}footer .version{font-size:.85rem}
 <section aria-labelledby="privacy"><h2 id="privacy">Fylgist með hafinu, ekki notandanum.</h2><p>Enginn notendareikningur. GPS-merkjum ekki safnað. Dagbók og persónuleg viðmið vistast í tækinu. Gagnaveitur geta séð IP-tölu og venjuleg tengigögn.</p><a class="button" href="privacy/">Persónuverndarstefna · drög</a></section>
 <section id="samskipti" aria-labelledby="contact"><h2 id="contact">Samskipti við Njörð</h2><p>Fyrir spurningar, ábendingar og persónuvernd:</p><p><a href="mailto:njordur.support@gmail.com">njordur.support@gmail.com</a></p><p>Njörður er í þróun og einkaprófun. Fyrirhugaður er ókeypis aðgangur án auglýsinga, áskriftar eða greiddra eiginleika. Engin niðurhals- eða greiðsluleið er virk á þessari síðu.</p></section>
 </main>
-<footer><p>Njörður · Reykjavík, Ísland · 2026</p><p class="credit">Hönnun og þróun: Lísa Rán Nikulásson</p><a href="privacy/">Persónuverndarstefna</a><p>Opinber kynningarsíða · Appið er enn í einkaprófun.</p><p class="version">Njörður Web 1.1</p></footer>
+<footer><p>Njörður · Reykjavík, Ísland · 2026</p><p class="credit">Hönnun og þróun: Lísa Rán Nikulásson</p><a href="privacy/">Persónuverndarstefna</a><p>Opinber kynningarsíða · Appið er enn í einkaprófun.</p><p class="version">Njörður Web 1.2</p></footer>
 </body></html>
